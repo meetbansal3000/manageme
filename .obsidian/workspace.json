@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "663bdc9f2e6863c3",
+        "id": "200ea578f1a0423a",
         "type": "tabs",
         "children": [
           {
-            "id": "793e067bb6b35bba",
+            "id": "8199721f11e340b5",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -181,8 +181,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "793e067bb6b35bba",
+  "active": "8199721f11e340b5",
   "lastOpenFiles": [
+    "skills/superpowers/assets/superpowers-small.svg",
+    "skills/ecc/node_modules/markdownlint/README.md",
+    "skills/ecc/docs/zh-CN/skills/kotlin-testing/SKILL.md",
     "dist/assets/index-DYU4vn-F.css",
     "src/components/ThemeToggle.tsx",
     "src/components/theme/ThemeToggle.tsx",
@@ -193,7 +196,6 @@
     "src/components/theme-provider.tsx",
     "node_modules/next-themes/dist/index.mjs",
     "node_modules/next-themes/dist/index.js",
-    "node_modules/next-themes/dist/index.d.ts",
     "node_modules/next-themes/README.md",
     "node_modules/next-themes/license.md",
     "skills/ecc/skills/remotion-video-creation/SKILL.md",
